@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Age Learning Hub</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 Smart Age Learning Hub</h1>
+
+    <p>Select Your Age Group</p>
+
+    <div class="cards">
+
+        <a href="/games/kids" class="card">
+            <img src="{{ url_for('static', filename='images/kids.jpg') }}">
+            <h2>5 - 10 Years</h2>
+        </a>
+
+        <a href="/games/teen" class="card">
+            <img src="{{ url_for('static', filename='images/teen.jpg') }}">
+            <h2>11 - 18 Years</h2>
+        </a>
+
+        <a href="/games/adult" class="card">
+            <img src="{{ url_for('static', filename='images/adult.jpg') }}">
+            <h2>19 - 40 Years</h2>
+        </a>
+
+        <a href="/games/senior" class="card">
+            <img src="{{ url_for('static', filename='images/senior.jpg') }}">
+            <h2>60+ Years</h2>
+        </a>
+
+    </div>
+
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>   

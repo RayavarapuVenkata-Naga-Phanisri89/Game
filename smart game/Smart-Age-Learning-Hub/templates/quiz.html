@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Quiz</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-game="{{ game }}">
+
+<div class="container">
+
+    <h1>🧠 Smart Quiz</h1>
+    <h3 id="progress">Question 1 / 5</h3>
+
+<div class="progress-bar">
+    <div id="progress-fill"></div>
+</div>
+     <br>
+    <div class="card">
+
+        <h2 id="question"></h2>
+
+        <br>
+
+        <button class="option" onclick="checkAnswer(0)"></button>
+
+        <button class="option" onclick="checkAnswer(1)"></button>
+
+        <button class="option" onclick="checkAnswer(2)"></button>
+
+        <button class="option" onclick="checkAnswer(3)"></button>
+
+        <br><br>
+
+        <h2 id="result"></h2>
+
+        <br>
+
+        <button id="nextBtn" onclick="nextQuestion()">
+            Next ➜
+        </button>
+
+        <button id="submitBtn"
+                onclick="submitQuiz()"
+                style="display:none;">
+            ✅ Submit Quiz
+        </button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

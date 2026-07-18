@@ -1,0 +1,305 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    text-align:center;
+}
+
+.container h1{
+    color:white;
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.container p{
+    color:white;
+    font-size:22px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+
+    width:100%;
+    max-width:500px;
+    margin:auto;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-decoration:none;
+    color:#333;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin:0;
+    font-size:18px;
+}
+.card img{
+    width:90px;
+    height:90px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+.option{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#4CAF50;
+    color:white;
+    transition:0.3s;
+}
+
+.option:hover{
+    background:#2E7D32;
+}
+button.option{
+
+    width:220px;
+    padding:12px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#4CAF50;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+button.option:hover{
+
+    background:#2E7D32;
+
+}
+.progress-bar{
+
+    width:100%;
+    height:20px;
+    background:#ddd;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:20px;
+
+}
+
+#progress-fill{
+
+    width:20%;
+    height:100%;
+    background:#4CAF50;
+    transition:0.5s;
+
+}
+
+#progress{
+
+    color:#333;
+    text-align:center;
+}
+.leaderboard-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 25px 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+
+.leaderboard-table th {
+    font-size: 20px;
+    padding: 12px;
+}
+
+
+.leaderboard-table td {
+    padding: 12px;
+}
+.name-box input {
+
+    padding: 12px;
+
+    width: 250px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ccc;
+
+    font-size: 16px;
+
+}
+/* ===========================================
+   RESPONSIVE DESIGN (Laptop + Tablet + Mobile)
+=========================================== */
+
+@media screen and (max-width:1024px){
+
+    .container{
+        width:95%;
+    }
+
+    .container h1{
+        font-size:38px;
+    }
+
+    .container p{
+        font-size:20px;
+    }
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media screen and (max-width:768px){
+
+    body{
+        padding:20px 10px;
+        align-items:flex-start;
+    }
+
+    .container{
+        width:100%;
+    }
+
+    .container h1{
+        font-size:30px;
+    }
+
+    .container p{
+        font-size:18px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    .card{
+        width:100%;
+        padding:20px;
+    }
+
+    .card img{
+        width:70px;
+        height:70px;
+    }
+
+    .card h3{
+        font-size:18px;
+    }
+
+    .option,
+    button.option{
+
+        width:100%;
+        margin:8px 0;
+        font-size:18px;
+        padding:14px;
+
+    }
+
+    input,
+    .name-box input{
+
+        width:100%;
+        font-size:16px;
+
+    }
+
+    .progress-bar{
+
+        height:16px;
+
+    }
+
+    table{
+
+        width:100%;
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+
+    }
+
+    .leaderboard-table{
+
+        border-spacing:12px 10px;
+        font-size:16px;
+
+    }
+
+}
+
+@media screen and (max-width:480px){
+
+    .container h1{
+        font-size:24px;
+    }
+
+    .container p{
+        font-size:16px;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+    .card img{
+        width:60px;
+        height:60px;
+    }
+
+    .option,
+    button.option{
+
+        font-size:16px;
+        padding:12px;
+
+    }
+
+    h2{
+        font-size:20px;
+    }
+
+    h3{
+        font-size:16px;
+    }
+
+    .leaderboard-table{
+
+        font-size:14px;
+
+    }
+
+}

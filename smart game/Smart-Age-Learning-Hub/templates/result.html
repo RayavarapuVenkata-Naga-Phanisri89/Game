@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🎉 Quiz Completed!</h1>
+
+        <br>
+
+        <h2>🏆 Score : {{ score }} / {{ total }}</h2>
+
+        <br>
+
+        <h2>📊 Percentage : {{ percentage }}%</h2>
+
+        <br>
+
+        <h2>🎖 Grade : {{ grade }}</h2>
+
+        <br>
+
+        <h2>{{ message }}</h2>
+
+        <br><br>
+
+        <a href="/">
+            <button class="option">
+                🏠 Home
+            </button>
+        </a>
+
+        <br><br>
+
+        <a href="/quiz/{{ game }}">
+            <button class="option">
+                🔄 Retry Quiz
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

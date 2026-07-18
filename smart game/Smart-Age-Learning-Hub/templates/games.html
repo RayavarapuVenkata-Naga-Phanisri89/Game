@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Games</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎮 Games</h1>
+
+    {% if age == "kids" %}
+
+        <h2>5 - 10 Years</h2>
+
+        <div class="cards">
+
+          <a href="/quiz/abc" class="card">
+    <h3>🔤 ABC Learning</h3>
+</a>
+
+<a href="/quiz/fruits" class="card">
+    <h3>🍎 Fruits Game</h3>
+</a>
+
+<a href="/quiz/animals" class="card">
+    <h3>🐶 Animal Match</h3>
+</a>
+
+<a href="/quiz/colors" class="card">
+    <h3>🎨 Colors Game</h3>
+</a>
+
+        </div>
+
+    {% elif age == "teen" %}
+<h2>11 - 18 Years</h2>
+
+<div class="cards">
+   
+
+    <a href="/quiz/maths" class="card">
+        <h3>➕ Maths Quiz</h3>
+    </a>
+
+    <a href="/quiz/science" class="card">
+        <h3>🧪 Science Quiz</h3>
+    </a>
+
+    <a href="/quiz/gk" class="card">
+        <h3>🌍 General Knowledge</h3>
+    </a>
+
+    <a href="/quiz/memory" class="card">
+        <h3>🧠 Memory Challenge</h3>
+    </a>
+
+</div>
+    {% elif age == "adult" %}
+
+       <h2>19 - 40 Years</h2>
+
+<div class="cards">
+
+    <a href="/quiz/finance" class="card">
+        <h3>💰 Financial Quiz</h3>
+    </a>
+
+    <a href="/quiz/health" class="card">
+        <h3>❤️ Health Quiz</h3>
+    </a>
+
+    <a href="/quiz/roadsafety" class="card">
+        <h3>🚦 Road Safety</h3>
+    </a>
+
+    <a href="/quiz/logic" class="card">
+        <h3>🧩 Logic Puzzle</h3>
+    </a>
+
+</div>
+    {% else %}
+
+      <h2>60+ Years</h2>
+
+<div class="cards">
+
+    <a href="/quiz/seniormemory" class="card">
+        <h3>🧠 Memory Game</h3>
+    </a>
+
+    <a href="/quiz/seniorhealth" class="card">
+        <h3>❤️ Health Tips</h3>
+    </a>
+
+    <a href="/quiz/india" class="card">
+        <h3>🇮🇳 India Quiz</h3>
+    </a>
+
+    <a href="/quiz/nature" class="card">
+        <h3>🌿 Nature Quiz</h3>
+    </a>
+
+</div>
+    {% endif %}
+
+    <br><br>
+
+    <a href="/" class="card">⬅ Back to Home</a>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>      
